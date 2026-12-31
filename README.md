@@ -14,8 +14,8 @@
 - 배포까지 완료해 실제 동작하는 서비스로 시연하고, 기업으로부터 상용화 가능성을 높게 평가받음
 - `OpenAI (gpt-5.4-mini · gpt-image-2)` `ElevenLabs` `whiteboard-animator` `Remotion` `FFmpeg` `FastAPI` `React` `Railway` `Vercel`
 
-### 🚗 [차곡카](https://chagokcar-theta.vercel.app) · 개인 프로젝트
-`2026.08 ~ 2026.09` · 기획, 개발 및 배포, 사용자 테스트 분석 · [GitHub](https://github.com/iridescentzia/chagokcar)
+### 🚗 [차곡카](https://github.com/iridescentzia/chagokcar) · 개인 프로젝트
+`2026.08 ~ 2026.09` · 기획, 개발 및 배포, 사용자 테스트 분석
 
 사고 싶은 차와 목표 선수금을 정하면, 매월 모을 금액이나 걸리는 기간과 취득세 · 공채를 포함한 총 구매비용을 계산해 주는 서비스
 - 차량 구매 과정의 여러 문제 중 '구매 전 선수금 마련'을 핵심 문제로 재정의 (설문 10명 중 8명이 필요한 월 저축액을 계산해 본 적 없음)
