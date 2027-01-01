@@ -50,17 +50,5 @@
 - CI/CD를 구축해, 기획부터 개발 · 배포까지 서비스의 전 과정을 경험
 - `Spring` `MyBatis` `MySQL` `Vue.js` `Docker` `GitHub Actions` `AWS (EC2 · ECR)` `Nginx`
 
-## 🏆 수상 · 수료
-
-- **스마트동스쿨 인턴십 수료** (2026.11) · 뚝딱쇼츠
-- **KB 해커톤 우수상** (2025.09) · 본선 20팀 중 · 베리셀렉트
-- **인천대학교 SW 성과 발표회 우수상** (2024.12) · 10개 팀 중 · Orange3 기반 청소년 비행행동 예측
-
-## 📚 교육 · 활동
-
-- **코멘토 서비스 기획 직무부트캠프** (2026.05 ~ 2026.06) · 벤치마킹, 문제 정의, Figma 프로토타입 기반 서비스 기획 실습
-- **KB IT's Your Life 6기** (2025.03 ~ 2025.08) · Spring · Vue.js 웹 서비스 개발, 가계부 웹 서비스 '잔액을 지켜토' · 여행 경비 정산 서비스 'N빵트립' 팀 프로젝트 진행
-- **LG Aimers 5기** (2024.07 ~ 2024.08) · ML/DL 이론 교육
-
 ## 🛠 Tools
 `Claude Code` `OpenAI API` `Figma` `Notion` `React` `TypeScript` `Vue.js` `Spring` `MyBatis` `FastAPI` `Supabase` `MySQL` `PostgreSQL` `SwiftUI` `Python` `Docker` `Vercel` `Railway`
